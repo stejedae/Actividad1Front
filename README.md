@@ -1,16 +1,16 @@
-# React + Vite
+# Relatos de Papel · Front-end (Actividad 1 · Grupo 29)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SPA en React 19 + Vite + React Router. Desarrollo Web Full Stack (UNIR).
 
-Currently, two official plugins are available:
+```
+npm install
+npm run dev      # desarrollo en http://localhost:5173
+npm run build    # producción (dist/)
+npm run lint
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Usuarios de prueba: `lector` / `123456` y `biblio` / `password123`.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Estructura (igual que el código de apoyo del profesor): `src/components/<Nombre>/`, `src/context/`, `src/hooks/`, `src/utils/` (mocks).
+Despliegue en Vercel: `vercel.json` reescribe todas las rutas a `index.html`.
+Documentación para la entrega: `docs/uso-ia.md` y `docs/guion-videomemoria.md`.
