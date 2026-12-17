@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import "./BookCard.css";
 import { money } from "../../utils/format";
 
-// Solo enlaza al detalle: añadir al carrito se hace desde la ficha del libro.
+// Añadir al carrito solo se hace desde la ficha del libro
 export default function BookCard({ book }) {
   const soldOut = book.stock === 0;
   return (

@@ -12,7 +12,6 @@ export default function Login() {
   const navigate = useNavigate();
   const { login, isLoading, error, clearError } = useLogin();
 
-  // Con la sesión iniciada no tiene sentido ver el login: va al perfil o a la ruta que se intentaba abrir
   if (user) {
     return <Navigate to={location.state?.from || "/profile"} replace />;
   }
