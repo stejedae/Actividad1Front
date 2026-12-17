@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { AuthContext } from "../context/auth/AuthContext";
 import { mockUsers } from "../utils/mockUsers";
 
-// Custom hook: encapsula la autenticación simulada (estado de carga, errores, login y logout).
+// Custom hook con el login y el logout simulados, más el estado de carga y de error.
 export function useLogin() {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
@@ -20,7 +20,7 @@ export function useLogin() {
       return { success: false };
     }
 
-    // Simula la petición HTTP al back-end
+    // Simula la llamada al back-end
     await new Promise((resolve) => setTimeout(resolve, 800));
 
     const found = mockUsers.find((u) => u.username === username && u.password === password);
@@ -30,7 +30,7 @@ export function useLogin() {
       setError("Credenciales incorrectas");
       return { success: false };
     }
-    // Nunca se guarda la contraseña en el estado global
+    // La contraseña no se guarda en el estado
     const safeUser = { ...found };
     delete safeUser.password;
     setUser(safeUser);
@@ -38,7 +38,7 @@ export function useLogin() {
   };
 
   const logout = () => {
-    // Se navega primero y se limpia la sesión después: así la ruta privada no redirige a /login
+    // Primero navegamos y después borramos la sesión; si no, la ruta privada nos manda a /login
     navigate("/");
     setTimeout(() => setUser(null), 100);
   };

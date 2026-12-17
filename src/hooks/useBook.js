@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
 import { mockBooks } from "../utils/mockBooks";
 
-// Carga el detalle de un libro por id (simulado).
-// "loading" se deriva: mientras el resultado guardado no corresponda al id pedido, se está cargando.
+// Carga simulada del detalle de un libro.
+// loading se deduce: mientras el resultado guardado no sea del id pedido, sigue cargando.
 export function useBook(bookId) {
   const [result, setResult] = useState({ id: null, book: null, error: "" });
 
