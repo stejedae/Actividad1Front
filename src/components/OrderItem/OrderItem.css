@@ -1,0 +1,8 @@
+.order-item { list-style: none; display: grid; gap: 0.3rem; padding: 1rem 1.2rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+.order-item-head { display: flex; justify-content: space-between; align-items: center; color: var(--ink); }
+.order-status { font-size: 0.78rem; font-weight: 700; padding: 0.1rem 0.6rem; border-radius: 99px; border: 1px solid var(--warn); color: var(--warn); }
+.order-status.ok { border-color: var(--ok); color: var(--ok); }
+.order-item-date { font-size: 0.9rem; }
+.order-item-lines { margin: 0.3rem 0; padding-left: 1.1rem; }
+.order-item-lines li { list-style: disc; }
+.order-item-total { text-align: right; }
