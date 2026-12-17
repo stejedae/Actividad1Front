@@ -1,0 +1,8 @@
+.home { display: grid; gap: 1.5rem; }
+.home-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; }
+.home-head h1 { font-size: 2.1rem; }
+.home-filters { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.chip { border: 1px solid var(--line); background: var(--card); color: var(--ink-soft); border-radius: 99px; padding: 0.3rem 0.9rem; cursor: pointer; }
+.chip:hover { border-color: var(--wine); }
+.chip.is-active { background: var(--wine); border-color: var(--wine); color: #fff; }
+.home-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1.2rem; }
