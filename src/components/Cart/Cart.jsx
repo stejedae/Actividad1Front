@@ -4,7 +4,7 @@ import "./Cart.css";
 import { CartContext } from "../../context/cart/CartContext";
 import { money } from "../../utils/format";
 
-// Panel lateral desplegable. Se abre desde el Menu y al añadir un libro.
+// Panel lateral: se abre desde el menú o al añadir un libro.
 export default function Cart() {
   const { items, removeFromCart, totalItems, totalPrice, isOpen, setIsOpen } = useContext(CartContext);
 

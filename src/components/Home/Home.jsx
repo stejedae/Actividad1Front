@@ -10,7 +10,7 @@ export default function Home() {
   const [query, setQuery] = useState("");
   const [genre, setGenre] = useState("Todos");
 
-  // La búsqueda filtra únicamente por título
+  // Por ahora se busca solo por título
   const visibleBooks = useMemo(() => {
     const text = query.trim().toLowerCase();
     return books.filter(

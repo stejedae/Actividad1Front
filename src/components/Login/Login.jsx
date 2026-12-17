@@ -12,7 +12,7 @@ export default function Login() {
   const navigate = useNavigate();
   const { login, isLoading, error, clearError } = useLogin();
 
-  // Si ya hay sesión, se redirige al perfil (o a la ruta que se intentaba abrir)
+  // Con la sesión iniciada no tiene sentido ver el login: va al perfil o a la ruta que se intentaba abrir
   if (user) {
     return <Navigate to={location.state?.from || "/profile"} replace />;
   }
@@ -35,7 +35,6 @@ export default function Login() {
     }
     const result = await login(formData.username, formData.password);
     if (result.success) {
-      // Tras iniciar sesión correctamente se redirige a la vista de perfil
       navigate(location.state?.from || "/profile", { replace: true });
     }
   }

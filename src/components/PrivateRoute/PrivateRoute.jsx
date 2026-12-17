@@ -7,7 +7,7 @@ export default function PrivateRoute({ children }) {
   const location = useLocation();
 
   if (!user) {
-    // Se guarda la ruta pedida para volver a ella tras iniciar sesión
+    // Guardamos la ruta pedida para volver a ella después del login
     return <Navigate to="/login" state={{ from: location.pathname }} replace />;
   }
   return children;
