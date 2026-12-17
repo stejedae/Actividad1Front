@@ -1,0 +1,14 @@
+.menu {
+  position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; padding: 0.8rem 2rem; background: var(--card); border-bottom: 1px solid var(--line);
+}
+.menu-brand { display: flex; align-items: center; gap: 0.6rem; font-family: var(--serif); font-size: 1.3rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+.menu-mark { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 4px; background: var(--wine); color: #fff; }
+.menu-list { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
+.menu-list a, .menu-link { color: var(--ink-soft); text-decoration: none; font-weight: 600; background: none; border: 0; cursor: pointer; padding: 0; }
+.menu-list a:hover, .menu-link:hover { color: var(--wine); }
+.menu-list a.active { color: var(--wine); border-bottom: 2px solid var(--wine); }
+.menu-cart { display: flex; align-items: center; gap: 0.5rem; border: 1px solid var(--wine); background: transparent; color: var(--wine); border-radius: 6px; padding: 0.4rem 0.8rem; font-weight: 600; cursor: pointer; }
+.menu-cart:hover { background: #f1e4e4; }
+.menu-badge { min-width: 1.4rem; text-align: center; border-radius: 99px; background: var(--wine); color: #fff; font-size: 0.8rem; padding: 0 0.4rem; }
+@media (max-width: 640px) { .menu { padding: 0.8rem 1rem; } }
