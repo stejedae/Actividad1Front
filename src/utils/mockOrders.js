@@ -1,4 +1,3 @@
-// Pedidos de prueba por usuario (el perfil muestra los 5 últimos).
 export const mockOrders = [
   {
     id: "RP-1006",

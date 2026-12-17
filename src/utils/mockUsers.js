@@ -1,4 +1,3 @@
-// Usuarios de prueba. No hay registro: se asume que ya existen.
 export const mockUsers = [
   {
     id: 1,
