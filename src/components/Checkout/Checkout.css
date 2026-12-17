@@ -1,0 +1,9 @@
+.checkout { display: grid; gap: 1.2rem; }
+.checkout h1 { font-size: 2rem; }
+.checkout-table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); }
+.checkout-table th, .checkout-table td { padding: 0.8rem 1rem; text-align: left; border-bottom: 1px solid var(--line); }
+.checkout-table th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.checkout-table td small { display: block; font-size: 0.85rem; }
+.checkout-table tfoot td { font-weight: 700; color: var(--ink); font-size: 1.15rem; border-bottom: 0; }
+.checkout-table tfoot td:last-child { text-align: left; }
+.checkout-actions { display: flex; justify-content: flex-end; gap: 0.8rem; flex-wrap: wrap; }
