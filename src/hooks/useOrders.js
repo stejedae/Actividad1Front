@@ -2,7 +2,6 @@ import { useMemo } from "react";
 import { mockOrders } from "../utils/mockOrders";
 import { mockBooks } from "../utils/mockBooks";
 
-// Últimos pedidos de un usuario, con los libros resueltos y el total calculado.
 export function useOrders(userId, limit = 5) {
   return useMemo(
     () =>

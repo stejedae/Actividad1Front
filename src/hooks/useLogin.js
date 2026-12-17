@@ -3,7 +3,6 @@ import { useNavigate } from "react-router-dom";
 import { AuthContext } from "../context/auth/AuthContext";
 import { mockUsers } from "../utils/mockUsers";
 
-// Custom hook con el login y el logout simulados, más el estado de carga y de error.
 export function useLogin() {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
@@ -20,7 +19,6 @@ export function useLogin() {
       return { success: false };
     }
 
-    // Simula la llamada al back-end
     await new Promise((resolve) => setTimeout(resolve, 800));
 
     const found = mockUsers.find((u) => u.username === username && u.password === password);

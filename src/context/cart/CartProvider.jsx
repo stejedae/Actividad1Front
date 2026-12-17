@@ -10,7 +10,6 @@ export function CartProvider({ children }) {
     setItems((current) => {
       const existing = current.find((item) => item.book.id === book.id);
       if (!existing) return [...current, { book, quantity: 1 }];
-      // Sin pasar del stock disponible
       if (existing.quantity >= book.stock) return current;
       return current.map((item) =>
         item.book.id === book.id ? { ...item, quantity: item.quantity + 1 } : item
