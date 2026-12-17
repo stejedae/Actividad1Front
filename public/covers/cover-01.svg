@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Portada decorativa">
+<rect width="400" height="600" fill="#7c2d3a"/>
+<circle cx="200" cy="230" r="198.00000000000003" fill="#9b3b4b"/><circle cx="200" cy="230" r="154" fill="#b84d5d"/><circle cx="200" cy="230" r="110.00000000000001" fill="#d97a85"/><circle cx="200" cy="230" r="66" fill="#f2c0a8"/><rect x="60" y="430" width="280" height="6" fill="#f2c0a8"/><rect x="100" y="450" width="200" height="6" fill="#f2c0a8" opacity="0.6"/>
+<rect x="18" y="18" width="364" height="564" fill="none" stroke="#f2c0a8" stroke-width="3" opacity="0.7"/>
+<rect x="0" y="0" width="14" height="600" fill="#000" opacity="0.18"/>
+</svg>

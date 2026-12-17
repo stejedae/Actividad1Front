@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Portada decorativa">
+<rect width="400" height="600" fill="#23505a"/>
+<path d="M0 210 Q50 180 100 210 T200 210 T300 210 T400 210 V600 H0Z" fill="#2c6a76" opacity="0.85"/><path d="M0 252 Q50 222 100 252 T200 252 T300 252 T400 252 V600 H0Z" fill="#337a88" opacity="0.85"/><path d="M0 294 Q50 264 100 294 T200 294 T300 294 T400 294 V600 H0Z" fill="#3c8c9b" opacity="0.85"/><path d="M0 336 Q50 306 100 336 T200 336 T300 336 T400 336 V600 H0Z" fill="#4a9eae" opacity="0.85"/><path d="M0 378 Q50 348 100 378 T200 378 T300 378 T400 378 V600 H0Z" fill="#63b2c0" opacity="0.85"/><path d="M0 420 Q50 390 100 420 T200 420 T300 420 T400 420 V600 H0Z" fill="#82c4cf" opacity="0.85"/><path d="M0 462 Q50 432 100 462 T200 462 T300 462 T400 462 V600 H0Z" fill="#a3d6de" opacity="0.85"/><path d="M0 504 Q50 474 100 504 T200 504 T300 504 T400 504 V600 H0Z" fill="#c6e8ee" opacity="0.85"/>
+<rect x="18" y="18" width="364" height="564" fill="none" stroke="#c6e8ee" stroke-width="3" opacity="0.7"/>
+<rect x="0" y="0" width="14" height="600" fill="#000" opacity="0.18"/>
+</svg>
