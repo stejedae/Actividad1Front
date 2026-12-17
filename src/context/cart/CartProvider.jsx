@@ -2,7 +2,7 @@ import { useState } from "react";
 import { CartContext } from "./CartContext";
 
 export function CartProvider({ children }) {
-  // Cada elemento: { book, quantity }
+  // Cada elemento es { book, quantity }
   const [items, setItems] = useState([]);
   const [isOpen, setIsOpen] = useState(false);
 
@@ -10,7 +10,7 @@ export function CartProvider({ children }) {
     setItems((current) => {
       const existing = current.find((item) => item.book.id === book.id);
       if (!existing) return [...current, { book, quantity: 1 }];
-      // No se puede superar el stock disponible
+      // Sin pasar del stock disponible
       if (existing.quantity >= book.stock) return current;
       return current.map((item) =>
         item.book.id === book.id ? { ...item, quantity: item.quantity + 1 } : item
