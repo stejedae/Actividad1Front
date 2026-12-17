@@ -1,13 +1,78 @@
-.login { display: grid; place-items: start center; padding: 1rem 0; }
-.login-card { width: 100%; max-width: 26rem; display: grid; gap: 0.5rem; padding: 2rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
-.login-card h1 { font-size: 1.9rem; }
-.login-form { display: grid; gap: 0.5rem; margin-top: 1rem; }
-.login-form label { font-weight: 600; color: var(--ink); }
-.login-form input { padding: 0.65rem 0.8rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
-.login-form input:focus { outline: 2px solid var(--wine); outline-offset: 1px; }
-.login-form input.invalid { border-color: var(--warn); }
-.login-form .btn { margin-top: 0.6rem; }
-.field-error { color: var(--warn); font-size: 0.85rem; }
-.login-error { padding: 0.7rem 0.9rem; border-radius: 6px; background: #fbe9e4; color: var(--warn); border: 1px solid #efc4b6; }
-.login-demo { margin-top: 1.2rem; padding: 0.9rem 1rem; border-radius: 6px; background: var(--paper); border: 1px dashed var(--line); font-size: 0.92rem; }
-.login-demo h2 { font-size: 1rem; margin-bottom: 0.3rem; }
+.login {
+    display: grid;
+    place-items: start center;
+    padding: 1rem 0;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 26rem;
+    display: grid;
+    gap: 0.5rem;
+    padding: 2rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.login-card h1 {
+    font-size: 1.9rem;
+}
+
+.login-form {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.login-form label {
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.login-form input {
+    padding: 0.65rem 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: #fff;
+}
+
+.login-form input:focus {
+    outline: 2px solid var(--wine);
+    outline-offset: 1px;
+}
+
+.login-form input.invalid {
+    border-color: var(--warn);
+}
+
+.login-form .btn {
+    margin-top: 0.6rem;
+}
+
+.field-error {
+    color: var(--warn);
+    font-size: 0.85rem;
+}
+
+.login-error {
+    padding: 0.7rem 0.9rem;
+    border-radius: 6px;
+    background: #fbe9e4;
+    color: var(--warn);
+    border: 1px solid #efc4b6;
+}
+
+.login-demo {
+    margin-top: 1.2rem;
+    padding: 0.9rem 1rem;
+    border-radius: 6px;
+    background: var(--paper);
+    border: 1px dashed var(--line);
+    font-size: 0.92rem;
+}
+
+.login-demo h2 {
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+}
