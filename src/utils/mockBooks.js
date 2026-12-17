@@ -1,6 +1,6 @@
-// Datos de prueba del catálogo de Relatos de Papel (generados con IA): exactamente 500 libros.
-// Precios en pesos colombianos (COP). Cada libro tiene una portada elegida al azar entre 10 imágenes (public/covers).
-// Simulan la respuesta de un futuro back-end: GET /api/v1/books
+// Catálogo de prueba: 500 libros generados con IA.
+// Precios en pesos colombianos (COP). Cada libro lleva una de las 10 portadas de public/covers.
+// Simula la respuesta de GET /api/v1/books.
 export const mockBooks = [
   {"id":1,"title":"Cien años de soledad","author":"Gabriel García Márquez","genre":"Novela","price":72000,"stock":12,"year":1967,"pages":471,"isbn":"978-84-376-0494-7","cover":"/covers/cover-04.svg","description":"La saga de la familia Buendía en el mítico Macondo, entre guerras, amores imposibles y una soledad que se hereda de generación en generación."},
   {"id":2,"title":"El amor en los tiempos del cólera","author":"Gabriel García Márquez","genre":"Novela","price":67000,"stock":7,"year":1985,"pages":464,"isbn":"978-84-397-0316-6","cover":"/covers/cover-04.svg","description":"Florentino Ariza espera más de cincuenta años para declarar de nuevo su amor a Fermina Daza."},
