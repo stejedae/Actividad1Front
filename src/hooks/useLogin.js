@@ -38,8 +38,9 @@ export function useLogin() {
   };
 
   const logout = () => {
-    setUser(null);
+    // Se navega primero y se limpia la sesión después: así la ruta privada no redirige a /login
     navigate("/");
+    setTimeout(() => setUser(null), 100);
   };
 
   return { login, logout, isLoading, error, clearError: () => setError("") };
