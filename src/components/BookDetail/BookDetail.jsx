@@ -27,9 +27,7 @@ export default function BookDetail() {
     <article className="book-detail">
       <Link to="/home" className="book-detail-back">← Volver al catálogo</Link>
       <div className="book-detail-layout">
-        <div className="book-detail-cover" style={{ background: book.cover }} aria-hidden="true">
-          <span>{book.genre}</span>
-        </div>
+        <img className="book-detail-cover" src={book.cover} alt={`Portada de ${book.title}`} />
         <div className="book-detail-info">
           <p className="eyebrow">{book.genre}</p>
           <h1>{book.title}</h1>

@@ -8,7 +8,8 @@ export default function BookCard({ book }) {
   return (
     <li className="book-card">
       <Link to={`/books/${book.id}`} className="book-card-link">
-        <div className="book-cover" style={{ background: book.cover }} aria-hidden="true">
+        <div className="book-cover">
+          <img src={book.cover} alt={`Portada de ${book.title}`} loading="lazy" />
           <span>{book.genre}</span>
         </div>
         <div className="book-card-body">

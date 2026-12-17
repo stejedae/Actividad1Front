@@ -21,7 +21,7 @@ export default function Cart() {
         <ul className="cart-list">
           {items.map(({ book, quantity }) => (
             <li key={book.id} className="cart-item">
-              <span className="cart-swatch" style={{ background: book.cover }} aria-hidden="true" />
+              <img className="cart-swatch" src={book.cover} alt="" />
               <div className="cart-item-info">
                 <Link to={`/books/${book.id}`} onClick={() => setIsOpen(false)}>{book.title}</Link>
                 <span>{quantity} × {money.format(book.price)}</span>
