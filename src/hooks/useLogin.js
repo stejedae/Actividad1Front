@@ -31,7 +31,8 @@ export function useLogin() {
       return { success: false };
     }
     // Nunca se guarda la contraseña en el estado global
-    const { password: _password, ...safeUser } = found;
+    const safeUser = { ...found };
+    delete safeUser.password;
     setUser(safeUser);
     return { success: true };
   };

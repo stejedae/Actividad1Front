@@ -2,26 +2,26 @@ import { useState, useEffect } from "react";
 import { mockBooks } from "../utils/mockBooks";
 
 // Carga el detalle de un libro por id (simulado).
+// "loading" se deriva: mientras el resultado guardado no corresponda al id pedido, se está cargando.
 export function useBook(bookId) {
-  const [book, setBook] = useState(null);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
+  const [result, setResult] = useState({ id: null, book: null, error: "" });
 
   useEffect(() => {
-    setLoading(true);
-    setError("");
     const timer = setTimeout(() => {
       const found = mockBooks.find((b) => b.id === Number(bookId));
-      if (found) {
-        setBook(found);
-      } else {
-        setBook(null);
-        setError("Libro no encontrado");
-      }
-      setLoading(false);
+      setResult({
+        id: bookId,
+        book: found ?? null,
+        error: found ? "" : "Libro no encontrado",
+      });
     }, 400);
     return () => clearTimeout(timer);
   }, [bookId]);
 
-  return { book, loading, error };
+  const loading = result.id !== bookId;
+  return {
+    book: loading ? null : result.book,
+    loading,
+    error: loading ? "" : result.error,
+  };
 }
