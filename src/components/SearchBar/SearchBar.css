@@ -1,0 +1,4 @@
+.searchbar { display: block; width: 100%; max-width: 28rem; }
+.searchbar-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.searchbar input { width: 100%; padding: 0.7rem 1rem; border: 1px solid var(--line); border-radius: 99px; background: #fff; }
+.searchbar input:focus { outline: 2px solid var(--wine); outline-offset: 1px; }
