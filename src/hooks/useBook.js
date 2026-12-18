@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { mockBooks } from "../utils/mockBooks";
 
-// loading se deduce: mientras el resultado guardado no sea del id pedido, sigue cargando
 export function useBook(bookId) {
   const [result, setResult] = useState({ id: null, book: null, error: "" });
 

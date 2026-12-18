@@ -28,7 +28,6 @@ export function useLogin() {
       setError("Credenciales incorrectas");
       return { success: false };
     }
-    // La contraseña no se guarda en el estado
     const safeUser = { ...found };
     delete safeUser.password;
     setUser(safeUser);
@@ -36,7 +35,6 @@ export function useLogin() {
   };
 
   const logout = () => {
-    // Primero navegamos y después borramos la sesión; si no, la ruta privada nos manda a /login
     navigate("/");
     setTimeout(() => setUser(null), 100);
   };
