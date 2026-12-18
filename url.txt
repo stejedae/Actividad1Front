@@ -1,1 +1,0 @@
-URL del proyecto desplegado en Vercel: https://actividad1-front.vercel.app/
