@@ -11,7 +11,6 @@ export default function Checkout() {
   const navigate = useNavigate();
 
   function handlePay() {
-    // Alerta, vaciar el carrito y volver al catálogo, en ese orden
     window.alert("¡Pedido realizado con éxito! Gracias por tu compra.");
     clearCart();
     navigate("/home");

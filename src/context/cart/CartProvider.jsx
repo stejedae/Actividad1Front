@@ -2,7 +2,6 @@ import { useState } from "react";
 import { CartContext } from "./CartContext";
 
 export function CartProvider({ children }) {
-  // Cada elemento es { book, quantity }
   const [items, setItems] = useState([]);
   const [isOpen, setIsOpen] = useState(false);
 
